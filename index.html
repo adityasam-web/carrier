@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerConnect | Find your next opportunity</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">C</span> Career<span>Connect</span></a>
+  <nav><a class="active" href="#home">Home</a><a href="#jobs">Find Jobs</a><a href="#how">How it works</a></nav>
+  <div class="nav-actions"><button class="btn btn-ghost" id="loginBtn">Log in</button><button class="btn btn-dark" id="signupBtn">Sign up</button></div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> YOUR CAREER STARTS HERE</div>
+    <h1>Find a job that<br><em>moves you forward.</em></h1>
+    <p class="hero-text">Discover opportunities from companies that value your skills. Your next chapter starts with one search.</p>
+    <div class="search-box">
+      <label>⌕ <input id="searchInput" placeholder="Job title or keyword"></label>
+      <label>⌖ <select id="locationSelect"><option value="">Any location</option><option>Pune</option><option>Mumbai</option><option>Bengaluru</option><option>Remote</option></select></label>
+      <button class="btn btn-primary" id="searchBtn">Search jobs <span>→</span></button>
+    </div>
+    <div class="popular">Popular: <button class="tag" data-search="Frontend">Frontend</button><button class="tag" data-search="Python">Python</button><button class="tag" data-search="UI Designer">UI Designer</button></div>
+  </div>
+  <div class="hero-art">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="floating-card card-top"><span class="mini-icon purple">✦</span><div><b>Great opportunity!</b><small>New jobs added today</small></div></div>
+    <div class="profile-card"><div class="profile-head"><div class="avatar">JD</div><span class="online"></span></div><h3>Your next role</h3><p>Build a career you love.</p><div class="profile-line"></div><div class="profile-line short"></div><div class="profile-bottom"><span>Career growth</span><b>↗</b></div></div>
+    <div class="floating-card card-bottom"><span class="mini-icon green">✓</span><div><b>Application ready</b><small>Take the next step</small></div></div>
+    <div class="sparkle s1">✳</div><div class="sparkle s2">✦</div>
+  </div>
+</section>
+<section class="stats"><div><b>2,400+</b><span>Open positions</span></div><div><b>850+</b><span>Companies</span></div><div><b>12k+</b><span>Career seekers</span></div><div><b>92%</b><span>Positive feedback</span></div></section>
+<section class="jobs-section" id="jobs">
+  <div class="section-heading"><div><div class="eyebrow">EXPLORE OPPORTUNITIES</div><h2>Featured <em>jobs</em></h2><p>Handpicked roles to help you make your next move.</p></div><button class="text-link" id="viewAll">View all jobs <span>→</span></button></div>
+  <div class="filter-row"><div class="filter-label">Browse by category</div><div class="filters"><button class="filter active" data-filter="All">All jobs</button><button class="filter" data-filter="Design">Design</button><button class="filter" data-filter="Development">Development</button><button class="filter" data-filter="Marketing">Marketing</button><button class="filter" data-filter="Data">Data</button></div></div>
+  <div class="job-grid" id="jobGrid"></div>
+  <div class="empty-state hidden" id="emptyState">No matching jobs found. Try another keyword or category.</div>
+</section>
+<section class="how-section" id="how"><div class="eyebrow">SIMPLE & STRAIGHTFORWARD</div><h2>Your next job in <em>3 steps</em></h2><div class="steps"><article><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Discover</h3><p>Search roles that match your interests, skills and goals.</p></article><article><div class="step-number">02</div><div class="step-icon">▤</div><h3>Apply</h3><p>Find the right opportunity and send your application.</p></article><article><div class="step-number">03</div><div class="step-icon">↗</div><h3>Grow</h3><p>Track your applications and take the next step in your career.</p></article></div></section>
+<section class="cta"><div><div class="eyebrow light">READY FOR WHAT'S NEXT?</div><h2>Your future is calling.<br><em>Let's answer it.</em></h2></div><button class="btn btn-white" id="ctaBtn">Explore opportunities →</button></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">C</span> Career<span>Connect</span></a><p>Made to help you find work that matters.</p><span>© 2026 CareerConnect. Demo frontend project.</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal hidden" id="modal"><div class="modal-card"><button class="modal-close" id="modalClose">×</button><div class="eyebrow">CAREERCONNECT</div><h2 id="modalTitle">Welcome back</h2><p id="modalText">This is a frontend demo. Connect a backend to enable real accounts.</p><input placeholder="Email address" type="email"><input placeholder="Password" type="password"><button class="btn btn-primary full" id="modalSubmit">Continue</button><small>Demo only — no information is stored.</small></div></div>
+<script src="js/script.js"></script>
+</body></html>
