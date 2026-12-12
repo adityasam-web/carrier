@@ -28,3 +28,6 @@ You can also install the **Live Server** extension in Visual Studio Code and lau
 
 ## Important
 This is a frontend-only demo. Login, signup and job applications are simulated in the browser. A backend and database are required for real user accounts and application storage.
+
+*IMP* 
+THESE IS ONLY FRONTEND.
